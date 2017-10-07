@@ -2,7 +2,7 @@
 
 This tool tracks coverage of a pull request. This changes based on the input.
 
-## For phpunit
+## For phpunit / Unit tests metrics
 
 phpunit only considers lines with code on, This comes back in the clover file, so a more accurate measure can be used.
 
