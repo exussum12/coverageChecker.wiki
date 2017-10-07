@@ -16,6 +16,9 @@ Other tools which only provide the lines which do not comply have a differnt cal
 
 Same example as above, all of the lines are now considered, so 1/15 is not covered  = 93% covered (14/15 lines)
 
+Covered in this case means that the tool has not reported an error for the line. So a phpcs line not covered means the coding standard check has 1 line with a standards violation
+
+
 ## Minimum coverage
 
 When using the minimum coverage, the build will fail if below the number (exit code > 0) or show in the output itself it has failed.
