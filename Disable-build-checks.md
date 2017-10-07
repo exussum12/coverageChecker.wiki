@@ -1,0 +1,1 @@
+As diffFilter takes output from other tools, See their guides for ignoring code. Most provide a docblock which can be used to disable for some lines / a whole class
