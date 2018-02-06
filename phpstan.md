@@ -1,3 +1,8 @@
+# Notes before use
+
+Phpstan has a levels based system. Using `-l 0` (the default) should give a manageable number if errors. If you can use it **without** diffFilter then that is the better option.
+
+
 # Basic Usage
 
     phpstan analyze src || true > phpstan.txt
