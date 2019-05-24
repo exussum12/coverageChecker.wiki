@@ -8,10 +8,10 @@ You can re use the diff between tests for example
 
     git diff origin/master... > diff.txt
     
-    phpcs --standard=psr2 src || true > phpcs.json
+    phpcs --standard=psr2 src > phpcs.json || true
     ./vendor/bin/diffFilter --phpcs diff.txt phpcs.json
     
-    phpmd src xml cleancode || true > phpmd.xml
+    phpmd src xml cleancode > phpmd.xml  || true 
     ./vendor/bin/diffFilter --phpmd diff.txt phpmd.xml 90
 
 
