@@ -18,7 +18,7 @@ As diffFilter will only fail on lines changed, you can run just the changed file
 
 This will generate a list of files to check, please note this will only include php files, if you use any other file extensions be sure to check them.
 
-    phpcs --report=json --file-list=files.txt || true > phpcs.json
+    phpcs --report=json --file-list=files.txt > phpcs.json || true 
 
 This will run only the changed files in this branch (assuming its branched from master) though phpcs, The speed will significantly increase as a result.
 
