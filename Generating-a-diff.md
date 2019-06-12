@@ -2,7 +2,7 @@ The generation of a diff can be done in multiple ways.
 
 The way which works in most places (CI server and locally with non committed changed)
 
-    git diff $(git merge-base origin/master...HEAD) > /tmp/diff.txt
+    git diff $(git merge-base origin/master HEAD) > /tmp/diff.txt
 
 This shows the all differences from the point the branch diverged with `origin/master` This is the safest version to use for both uncommitted changed (for example a pre commit hook) and in the CI server (finding the difference for the checked in code) 
 
